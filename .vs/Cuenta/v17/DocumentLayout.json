@@ -1,0 +1,108 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Estrella\\Cuenta\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DF92622C-34EB-4F67-B678-7C38C6D25F20}|Cuenta\\Cuenta.csproj|c:\\estrella\\cuenta\\cuenta\\cuentatrajetacreditooro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF92622C-34EB-4F67-B678-7C38C6D25F20}|Cuenta\\Cuenta.csproj|solutionrelative:cuenta\\cuentatrajetacreditooro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF92622C-34EB-4F67-B678-7C38C6D25F20}|Cuenta\\Cuenta.csproj|c:\\estrella\\cuenta\\cuenta\\cuentadecredito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF92622C-34EB-4F67-B678-7C38C6D25F20}|Cuenta\\Cuenta.csproj|solutionrelative:cuenta\\cuentadecredito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF92622C-34EB-4F67-B678-7C38C6D25F20}|Cuenta\\Cuenta.csproj|c:\\estrella\\cuenta\\cuenta\\cuentabancaria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF92622C-34EB-4F67-B678-7C38C6D25F20}|Cuenta\\Cuenta.csproj|solutionrelative:cuenta\\cuentabancaria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF92622C-34EB-4F67-B678-7C38C6D25F20}|Cuenta\\Cuenta.csproj|c:\\estrella\\cuenta\\cuenta\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF92622C-34EB-4F67-B678-7C38C6D25F20}|Cuenta\\Cuenta.csproj|solutionrelative:cuenta\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF92622C-34EB-4F67-B678-7C38C6D25F20}|Cuenta\\Cuenta.csproj|c:\\estrella\\cuenta\\cuenta\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF92622C-34EB-4F67-B678-7C38C6D25F20}|Cuenta\\Cuenta.csproj|solutionrelative:cuenta\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Estrella\\Cuenta\\Cuenta\\Form1.cs",
+              "RelativeDocumentMoniker": "Cuenta\\Form1.cs",
+              "ToolTip": "C:\\Estrella\\Cuenta\\Cuenta\\Form1.cs",
+              "RelativeToolTip": "Cuenta\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAACJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T00:08:47.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CuentaTrajetaCreditooro.cs",
+              "DocumentMoniker": "C:\\Estrella\\Cuenta\\Cuenta\\CuentaTrajetaCreditooro.cs",
+              "RelativeDocumentMoniker": "Cuenta\\CuentaTrajetaCreditooro.cs",
+              "ToolTip": "C:\\Estrella\\Cuenta\\Cuenta\\CuentaTrajetaCreditooro.cs",
+              "RelativeToolTip": "Cuenta\\CuentaTrajetaCreditooro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T00:08:44.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CuentaDeCredito.cs",
+              "DocumentMoniker": "C:\\Estrella\\Cuenta\\Cuenta\\CuentaDeCredito.cs",
+              "RelativeDocumentMoniker": "Cuenta\\CuentaDeCredito.cs",
+              "ToolTip": "C:\\Estrella\\Cuenta\\Cuenta\\CuentaDeCredito.cs",
+              "RelativeToolTip": "Cuenta\\CuentaDeCredito.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T00:08:10.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CuentaBancaria.cs",
+              "DocumentMoniker": "C:\\Estrella\\Cuenta\\Cuenta\\CuentaBancaria.cs",
+              "RelativeDocumentMoniker": "Cuenta\\CuentaBancaria.cs",
+              "ToolTip": "C:\\Estrella\\Cuenta\\Cuenta\\CuentaBancaria.cs",
+              "RelativeToolTip": "Cuenta\\CuentaBancaria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T00:07:41.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Estrella\\Cuenta\\Cuenta\\Form1.cs",
+              "RelativeDocumentMoniker": "Cuenta\\Form1.cs",
+              "ToolTip": "C:\\Estrella\\Cuenta\\Cuenta\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Cuenta\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T23:46:45.026Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

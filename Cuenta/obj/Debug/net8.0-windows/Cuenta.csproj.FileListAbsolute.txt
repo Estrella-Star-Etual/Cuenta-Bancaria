@@ -1,0 +1,17 @@
+C:\Estrella\Cuenta\Cuenta\bin\Debug\net8.0-windows\Cuenta.exe
+C:\Estrella\Cuenta\Cuenta\bin\Debug\net8.0-windows\Cuenta.deps.json
+C:\Estrella\Cuenta\Cuenta\bin\Debug\net8.0-windows\Cuenta.runtimeconfig.json
+C:\Estrella\Cuenta\Cuenta\bin\Debug\net8.0-windows\Cuenta.dll
+C:\Estrella\Cuenta\Cuenta\bin\Debug\net8.0-windows\Cuenta.pdb
+C:\Estrella\Cuenta\Cuenta\obj\Debug\net8.0-windows\Cuenta.Form1.resources
+C:\Estrella\Cuenta\Cuenta\obj\Debug\net8.0-windows\Cuenta.Properties.Resources.resources
+C:\Estrella\Cuenta\Cuenta\obj\Debug\net8.0-windows\Cuenta.csproj.GenerateResource.cache
+C:\Estrella\Cuenta\Cuenta\obj\Debug\net8.0-windows\Cuenta.GeneratedMSBuildEditorConfig.editorconfig
+C:\Estrella\Cuenta\Cuenta\obj\Debug\net8.0-windows\Cuenta.AssemblyInfoInputs.cache
+C:\Estrella\Cuenta\Cuenta\obj\Debug\net8.0-windows\Cuenta.AssemblyInfo.cs
+C:\Estrella\Cuenta\Cuenta\obj\Debug\net8.0-windows\Cuenta.csproj.CoreCompileInputs.cache
+C:\Estrella\Cuenta\Cuenta\obj\Debug\net8.0-windows\Cuenta.dll
+C:\Estrella\Cuenta\Cuenta\obj\Debug\net8.0-windows\refint\Cuenta.dll
+C:\Estrella\Cuenta\Cuenta\obj\Debug\net8.0-windows\Cuenta.pdb
+C:\Estrella\Cuenta\Cuenta\obj\Debug\net8.0-windows\Cuenta.genruntimeconfig.cache
+C:\Estrella\Cuenta\Cuenta\obj\Debug\net8.0-windows\ref\Cuenta.dll
